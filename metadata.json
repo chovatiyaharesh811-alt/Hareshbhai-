@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Smart Garage Manager (સ્માર્ટ ગેરેજ મેનેજર)",
+  "description": "A comprehensive garage management app for taking and delivering orders with AI-powered image editing for vehicle visualization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
